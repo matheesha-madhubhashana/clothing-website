@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="cart.css">
+</head>
+<body> 
+    <script src="cart.js"></script>
+
+    <header>
+
+        <h3 class="logo">
+            <a href="#">Fashion<span>Bug</span></a>
+        </h3>
+
+        <nav class="navbar">
+
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Shop</a></li>
+                <li><a href="#">Outfit Builder</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Account</a></li>
+                <li><a href="#">Cart</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    
+
+    <div class="image">
+        <img src="cart.jpg" alt="cart">
+        <div class="main">
+        <p class="cart">Shopping Cart    </p><br>
+        <p class="shop">Review your items before checkout   </p>
+        </div>
+      
+
+    </div>
+    <div class="cart-container">
+    <div class="cart-left">
+        <table border="1">
+            <tr>
+                <th>Product</th>
+                <th>Price</th>
+                <th>Quantity</th>
+                <th>Total</th>
+                <th>Action</th>
+            </tr>
+            <tr>
+                <td><img src="hoodie.jpg" alt="Hoodie"><br><b>Nike Hoodie</b><br>Size: M | Colour : Black</td>
+                <td>Rs.4990</td>
+                <td class="quantity"><button>-</button><span>1</span><button>+</button></td>
+                <td>Rs.4990</td>
+                <td><button class="delete">Delete</button></td>
+
+            </tr>
+
+            <tr>
+                <td><img src="shirt.jpg" alt="shirt"><br><b>Adidas T-Shirt</b><br>Size: L | Colour : White</td>
+                <td>Rs.2990</td>
+                <td class="quantity"><button>-</button><span>1</span><button>+</button></td>
+                <td>Rs.2990</td>
+                <td><button class="delete">Delete</button></td>
+
+            </tr>
+        </table>
+    </div>
+    
+
+    <div class="cart-right">
+        <h2>Order Summary   </h2>
+        <div class="order">
+            <div class="row"><span>Subtotal</span><b>Rs.7980</b></div>
+        </div>
+        <div class="row"><span>Shipping</span><b>Rs.300</b></div>
+
+        
+        <hr>
+        <div class="row total"><span>Total</span><span>Rs.8280</span></div>
+        <button class="checkout"><b>Proceed to Checkout</button></b>
+        <div class="or">-or-</div>
+        <button class="paypal">Pay with <b>Paypal</b><button>
+        <div>
+        <button class="paypal">Card Payment</button><br>
+        <p class="our">By processing you agree to our Terms & Privacy Policy<br>
+        Your payment is secure & encrypted <br>We accept:</p>
+        <img src="master.jpg" height="130px" >
+        <img src="visa.jpg" height="130px" >
+        <img src="express.jpg" height="130px" >
+        
+    
+       </div>
+       
+         
+           
+
+    </div>
+
+    
+
+    
+
+   
+</div>
+
+<div class="empty">
+    <p id="big">Your cart is empty!</p>
+    <p id="look">Looks like you haven't added anything to your cart yet<br><br>
+    <button id="small"  onmouseover="startShopping()"  onmouseout="endShopping()" onclick="
+        journey()">Start Shopping</button></p>
+    
+</div>
+<hr>
+
+<div class="high">
+    <button id="btn" onmouseover="continueShopping()" onmouseout="endContinueShopping()">Continue Shopping</button>
+</div>
+ <footer class="footer">
+
+        <div class="footer-container">
+
+
+           
+
+            <div class="footer-about">
+
+                <h3>
+                    Fashion<span>Bug</span>
+                </h3>
+
+                <p>
+                    Welcome to FashionBug! We bring you the latest
+                    fashion trends with stylish, comfortable, and
+                    high-quality clothing for every occasion.
+                    Discover your perfect style with our carefully
+                    selected collections at affordable prices.
+                    Dress confidently, look great, and express
+                    yourself with FashionBug!
+                </p>
+
+            </div>
+
+
+           
+
+            <div class="footer-links">
+
+                <h4>Quick Links</h4>
+
+                <ul>
+
+                    <li><a href="#">Home</a></li>
+
+                    <li><a href="#">Shop</a></li>
+
+                    <li><a href="#">Outfit Builder</a></li>
+
+                    <li><a href="#">About Us</a></li>
+
+                    <li><a href="#">My Account</a></li>
+
+                </ul>
+
+            </div>
+
+
+           
+
+            <div class="footer-contact">
+
+                <h4>Contact Us</h4>
+
+                <p>Location:Matara,Sri Lanka</p>
+                <p>Delivery: Island-wide</p>
+
+                <p>Payment: Cash on Delivery & Online payment</p>
+
+                <p>Follow us on social media</p>
+
+                <div class="social">
+                    <ul>
+                    <li><a href="inster#">Instergram</a></li>
+                    <li><a href="yt#">YouTube</a></li>
+                    <li><a href="fb#">FaceBook</a></li>
+                    </ul>
+                </div>
+                
+
+            </div>
+
+
+        </div>
+
+
+     
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 FashionBug Sri Lanka.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+   
+</body>
+</html>
