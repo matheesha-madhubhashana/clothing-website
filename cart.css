@@ -124,7 +124,7 @@
             
             width:300px;
             border-collapse: collapse;
-            background-color: rgb(155, 167, 222);
+            background-color: rgb(89, 90, 94);
         }
 
         th{
@@ -142,14 +142,14 @@
             vertical-align: middle;
         }
        .cart-right{
-        background-color: white;
+        background-color: rgb(90, 86, 86);
         border-radius: 15px;
         flex:1;
         height:fit-content;
         overflow:hidden;
         width: 200px;
         padding: 50px;
-        
+        margin:auto;
 
        }
 
@@ -279,7 +279,7 @@
         #look{
             font-family: 'Times New Roman', Times, serif;
             font-size: 30px;
-            color:#a70a0a;
+            color:#2b1d1d;
             text-align: center;
         }
 
@@ -295,6 +295,11 @@
         }
         .empty image{
             display:flex;
+        }
+
+        .empty{
+            background-color: #575454;
+            border-radius: 50px;
         }
 
         .our{
