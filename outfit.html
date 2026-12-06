@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FashionBug | Outfit Builder</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="outfit.css">
+</head>
+<body>
+
+  <!-- FashionBug Header -->
+<header>
+
+        <h3 class="logo">
+            <a href="index.html">Fashion<span>Bug</span></a>
+        </h3>
+
+        <nav class="navbar">
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="combo.html" class="current">Outfit Builder</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="account.html">Account</a></li>
+                <li><a href="cart.html">Cart</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+  <!-- Main Content -->
+  <main class="container">
+    <div class="page-header">
+      <h1>Outfit Builder</h1>
+      <p>Pick a top, a bottom and an accessory — save <strong>15%</strong> on the bundle.</p>
+    </div>
+
+    <div class="builder-layout">
+      <!-- Left Column: Item Selection -->
+      <div class="selection-column">
+        
+        <!-- Section 1: Top -->
+        <section class="category-section">
+          <h2>1. Choose a Top</h2>
+          <div class="product-grid">
+            <div class="product-card">
+              <div class="card-banner grad-blue">
+                <span class="emoji">👔</span>
+              </div>
+              <div class="card-info">
+                <h3>Linen Summer Shirt</h3>
+                <p class="price">LKR 6,500</p>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="card-banner grad-indigo">
+                <span class="emoji">👕</span>
+              </div>
+              <div class="card-info">
+                <h3>Classic Polo T-Shirt</h3>
+                <p class="price">LKR 4,200</p>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="card-banner grad-pink">
+                <span class="emoji">👗</span>
+              </div>
+              <div class="card-info">
+                <h3>Floral Wrap Dress</h3>
+                <p class="price">LKR 9,500</p>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="card-banner grad-gold">
+                <span class="emoji">👚</span>
+              </div>
+              <div class="card-info">
+                <h3>Cotton Blouse</h3>
+                <p class="price">LKR 5,400</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 2: Bottom -->
+        <section class="category-section">
+          <h2>2. Choose a Bottom</h2>
+          <div class="product-grid">
+            <div class="product-card">
+              <div class="card-banner grad-sand">
+                <span class="emoji">👖</span>
+              </div>
+              <div class="card-info">
+                <h3>Slim Fit Chinos</h3>
+                <p class="price">LKR 7,800</p>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="card-banner grad-sky">
+                <span class="emoji">👖</span>
+              </div>
+              <div class="card-info">
+                <h3>Denim Jeans</h3>
+                <p class="price">LKR 8,900</p>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="card-banner grad-slate">
+                <span class="emoji">👖</span>
+              </div>
+              <div class="card-info">
+                <h3>High-Waist Trousers</h3>
+                <p class="price">LKR 7,200</p>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="card-banner grad-rose">
+                <span class="emoji">👗</span>
+              </div>
+              <div class="card-info">
+                <h3>Pleated Midi Skirt</h3>
+                <p class="price">LKR 6,100</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 3: Accessory -->
+        <section class="category-section">
+          <h2>3. Choose an Accessory</h2>
+          <div class="product-grid">
+            <div class="product-card">
+              <div class="card-banner grad-cream">
+                <span class="emoji">👜</span>
+              </div>
+              <div class="card-info">
+                <h3>Canvas Tote Bag</h3>
+                <p class="price">LKR 2,800</p>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="card-banner grad-amber">
+                <span class="emoji">🪢</span>
+              </div>
+              <div class="card-info">
+                <h3>Leather Belt</h3>
+                <p class="price">LKR 3,500</p>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="card-banner grad-mint">
+                <span class="emoji">🧢</span>
+              </div>
+              <div class="card-info">
+                <h3>Knit Beanie</h3>
+                <p class="price">LKR 1,800</p>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="card-banner grad-lavender">
+                <span class="emoji">🕶️</span>
+              </div>
+              <div class="card-info">
+                <h3>Sunglasses</h3>
+                <p class="price">LKR 3,200</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Right Column: Sticky Summary Box -->
+      <aside class="summary-column">
+        <div class="summary-card">
+          <h2>Your Outfit</h2>
+
+          <div class="slot-box">
+            <strong>Top:</strong> <em>not selected</em>
+          </div>
+          <div class="slot-box">
+            <strong>Bottom:</strong> <em>not selected</em>
+          </div>
+          <div class="slot-box">
+            <strong>Accessory:</strong> <em>not selected</em>
+          </div>
+
+          <div class="size-selector">
+            <label for="size">Size (for top &amp; bottom)</label>
+            <select id="size" name="size">
+              <option value="S">S</option>
+              <option value="M" selected>M</option>
+              <option value="L">L</option>
+              <option value="XL">XL</option>
+            </select>
+          </div>
+
+          <div class="discount-note">
+            The 15% bundle discount is taken off the total of the three items.
+            Adding up the price automatically needs JavaScript, so it is not calculated here.
+          </div>
+
+          <a href="#" class="btn-add-bundle">Add Bundle to Cart</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- FashionBug Footer -->
+<footer class="footer">
+
+        <div class="footer-container">
+
+
+           
+
+            <div class="footer-about">
+
+                <h3>
+                    Fashion<span>Bug</span>
+                </h3>
+
+                <p>
+                    Welcome to FashionBug! We bring you the latest
+                    fashion trends with stylish, comfortable, and
+                    high-quality clothing for every occasion.
+                    Discover your perfect style with our carefully
+                    selected collections at affordable prices.
+                    Dress confidently, look great, and express
+                    yourself with FashionBug!
+                </p>
+
+            </div>
+
+
+           
+
+            <div class="footer-links">
+
+                <h4>Quick Links</h4>
+
+                <ul>
+
+                    <li><a href="index.html">Home</a></li>
+
+                    <li><a href="shop.html">Shop</a></li>
+
+                    <li><a href="combo.html">Outfit Builder</a></li>
+
+                    <li><a href="about.html">About Us</a></li>
+
+                    <li><a href="account.html">My Account</a></li>
+
+                </ul>
+
+            </div>
+
+
+           
+
+            <div class="footer-contact">
+
+                <h4>Contact Us</h4>
+
+                <p>Location:Matara,Sri Lanka</p>
+                <p>Delivery: Island-wide</p>
+
+                <p>Payment: Cash on Delivery & Online payment</p>
+
+                <p>Follow us on social media</p>
+
+                <div class="social">
+                    <ul>
+                    <li><a href="inster#">Instergram</a></li>
+                    <li><a href="yt#">YouTube</a></li>
+                    <li><a href="fb#">FaceBook</a></li>
+                    </ul>
+                </div>
+                
+
+            </div>
+
+
+        </div>
+
+
+     
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 FashionBug Sri Lanka.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
