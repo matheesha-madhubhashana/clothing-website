@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<!-- Member 5: Login / Register / Wishlist / Orders (HTML + CSS only)
+     The tabs work with hidden radio buttons. The forms are for display only. -->
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UrbanThread | Account</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site"><div class="container">
+  <a class="logo" href="index.html">URBAN<span>THREAD</span></a>
+  <nav class="main">
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="combo.html">Outfit Builder</a>
+    <a href="about.html">About</a>
+    <a href="account.html" class="active">Account</a>
+    <a href="cart.html">Cart</a>
+  </nav>
+</div></header>
+
+<br>
+<section class="section"><div class="container" style="max-width:850px">
+   <h2>My Account</h2>
+ <br> 
+<div class="note">Design demo: the login and register forms cannot check a password without JavaScript or a server, so the wishlist and order history below are sample content.</div>
+
+  <div class="tabset">
+    <input type="radio" name="tab" id="t-login" checked>
+    <input type="radio" name="tab" id="t-register">
+    <input type="radio" name="tab" id="t-wish">
+    <input type="radio" name="tab" id="t-orders">
+
+    <div class="tabs">
+      <label for="t-login">Login</label>
+      <label for="t-register">Register</label>
+      <label for="t-wish">Wishlist</label>
+      <label for="t-orders">Order History</label>
+    </div>
+
+    <div class="panels">
+
+      <div class="panel box" id="panel-login">
+        <form action="account.html" method="get">
+          <label>Email</label><input type="email" required>
+          <label>Password</label><input type="password" required>
+          <button class="btn" type="submit" style="margin-top:16px">Login</button>
+        </form>
+      </div>
+
+      <div class="panel box" id="panel-register">
+        <form action="account.html" method="get">
+          <label>Full name</label><input required>
+          <label>Email</label><input type="email" required>
+          <label>Password (min 6 characters)</label><input type="password" minlength="6" required>
+          <label>Confirm password</label><input type="password" minlength="6" required>
+          <button class="btn" type="submit" style="margin-top:16px">Create Account</button>
+        </form>
+      </div>
+
+      <div class="panel" id="panel-wish">
+        <div class="grid">
+          <a class="card" href="product.html#p5">
+            <div class="thumb" style="padding:0; overflow:hidden; background:none;">
+              <img src="frock.jpg" alt="Floral Wrap Dress" style="width:100%; height:100%; object-fit:cover; display:block;">
+            </div>
+            <div class="info">
+              <span class="tag">NEW</span>
+              <h3>Floral Wrap Dress</h3>
+              <div class="price">LKR 9,500</div>
+            </div>
+          </a>
+          <a class="card" href="product.html#p12">
+            <div class="thumb" style="padding:0; overflow:hidden; background:none;">
+              <img src="sunglass.jpg" alt="Sunglasses" style="width:100%; height:100%; object-fit:cover; display:block;">
+            </div>
+            <div class="info">
+              <span class="tag">NEW</span>
+              <h3>Sunglasses</h3>
+              <div class="price">LKR 3,200</div>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="panel" id="panel-orders">
+        <table>
+          <tr><th>Order</th><th>Date</th><th>Items</th><th>Payment</th><th>Total</th></tr>
+          <tr><td>#482915</td><td>12/11/2026</td><td>3</td><td>Cash on Delivery</td><td>LKR 13,760</td></tr>
+          <tr><td>#391204</td><td>02/10/2026</td><td>1</td><td>Card</td><td>LKR 6,850</td></tr>
+        </table>
+      </div>
+
+    </div>
+  </div>
+</div></section>
+
+<footer class="site"><div class="container">© 2026 UrbanThread Sri Lanka · Island-wide delivery · COD available</div></footer>
+</body>
+</html>
