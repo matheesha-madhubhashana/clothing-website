@@ -1,0 +1,401 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <title> FashionBug| Shop</title>
+
+    <link rel="stylesheet" href="shop.css">
+</head>
+
+<body>
+
+     <!-- Website Header -->
+<header>
+
+    <h3 class="logo">
+        <a href="mine.html">Fashion<span>Bug</span></a>
+    </h3>
+
+    <nav class="navbar">
+
+        <ul>
+            <li><a href="mine.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="outfit.html">Outfit Builder</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="mine.html">Account</a></li>
+            <li><a href="cart.html" id="cart-count">Cart</a></li>
+        </ul>
+
+    </nav>
+
+</header>
+
+    <main>
+
+        <section class="shop-section">
+
+            <h1>Shop All</h1>
+
+            <div class="shop-container">
+
+                <!-- Left side: Filters -->
+                <aside class="filter-sidebar">
+
+                    <h2>Filters</h2>
+                    <div class="filter-group">
+
+                        <h3>Category</h3>
+
+                        <div class="filter-options">
+
+                            <label>
+                                <input type="radio" name="category" value="all" checked>
+                                All
+                            </label>
+
+                            <label>
+                                <input type="radio" name="category" value="men">
+                                Men
+                            </label>
+
+                            <label>
+                                <input type="radio" name="category" value="Women">
+                                Women
+                            </label>
+
+                            <label>
+                                <input type="radio" name="category" value="accessories">
+                                Accessories
+                            </label>
+
+                        </div>
+                    </div>
+                    <!-- Price Filter -->
+                    <div class="filter-group">
+
+                        <h3>Price (LKR)</h3>
+
+                        <div class="filter-options">
+
+                            <label>
+                                <input type="radio" name="price" value="any" checked>
+                                Any
+                            </label>
+
+                            <label>
+                                <input type="radio" name="price" value="under-5000">
+                                Under 5,000
+                            </label>
+
+                            <label>
+                                <input type="radio" name="price" value="5000-7999">
+                                5,000 - 7,999
+                            </label>
+
+                            <label>
+                                <input type="radio" name="price" value="8000-plus">
+                                8,000+
+                            </label>
+
+                        </div>
+                    </div>    
+                    <div class="filter-group">
+                        <!--size filter-->
+
+                        <h3>Size</h3>
+
+                        <div class="filter-options">
+
+                            <label>
+                                <input type="radio" name="size" value="any" checked>
+                                Any
+                            </label>
+
+                            <label>
+                                <input type="radio" name="size" value="s">
+                                S
+                            </label>
+
+                            <label>
+                                <input type="radio" name="size" value="m">
+                                M
+                            </label>
+
+                            <label>
+                                <input type="radio" name="size" value="l">
+                                L
+                            </label>
+
+                            <label>
+                                <input type="radio" name="size" value="xl">
+                                XL
+                            </label>
+
+                        </div>
+                    </div>
+                </aside>
+
+
+                <!-- Right side: Products -->
+                <section class="products-section">
+
+                    <h2>All Products</h2>
+                    <div class="product-grid">
+                        <!-- classic blck-Tshirt -->
+                        <article class="product-card"
+                                 data-category="men"
+                                 data-price="3500"
+                                 data-colour="black"
+                                 data-sizes="s,m,l,xl"
+                                 data-new="false">
+                            <div class="product-image">
+                                <img src="images/blcktshrt.png" alt="Classic Black T-shirt">
+                            </div>
+
+                            <div class="product-info">
+                                <h3>Classic Black T-Shirt</h3>
+                                <p class="product-price">LKR 3,500</p>
+                                <button onclick="addToCart()">Add to Cart</button>
+                            </div>
+                        </article>
+
+                        <!-- women white pants -->
+                        <article class="product-card"
+                                 data-category="women"
+                                 data-price="3490"
+                                 data-colour="white"
+                                 data-sizes="s,m,l"
+                                 data-new="true">
+                                <div class="product-image">
+                                    <span class="product-badge">new</span>
+                                    <img src="images/wpants.png" alt="Women white trouser">
+                                </div>
+
+                                <div class="product-info">
+                                    <h3>Women's Trouser</h3>
+                                    <p class="product-price">LKR 3,490</p>
+                                    <button onclick="addToCart()">Add to Cart</button>
+                                </div>
+                        </article>
+
+                         <!-- men's blackshirt -->
+                        <article class="product-card"
+                                 data-category="men"
+                                 data-price="3990"
+                                 data-colour="black"
+                                 data-sizes="s,m,l"
+                                 data-new="true">
+                                <div class="product-image">
+                                    <span class="product-badge">new</span>
+                                    <img src="images/lshirt.png" alt="men's blackshirt">
+                                </div>
+
+                                <div class="product-info">
+                                    <h3>Men's Black-Shirt</h3>
+                                    <p class="product-price">LKR 3990</p>
+                                    <button onclick="addToCart()">Add to Cart</button>
+                                </div>
+                        </article>
+
+                        <!-- clsic whte-T Card -->
+                        <article class="product-card"
+                                 data-category="men"
+                                 data-price="3200"
+                                 data-colour="white"
+                                 data-sizes="s,m,l"
+                                 data-new="true">
+                                <div class="product-image">
+                                    <span class="product-badge">new</span>
+                                    <img src="images/whitetshirt.png" alt="Classic White T-shirt">
+                                </div>
+
+                                <div class="product-info">
+                                    <h3>Classic White T-Shirt</h3>
+                                    <p class="product-price">LKR 3,200</p>
+                                    <button onclick="addToCart()">Add to Cart</button>
+                                </div>
+                        </article>
+
+                        <!--Women blackfrock-->
+
+                        <article class="product-card"
+                                 data-category="women"
+                                 data-price="5200"
+                                 data-colour="black"
+                                 data-sizes="s,m,l"
+                                 data-new="true">
+                                <div class="product-image">
+                                    <img src="images/blackfrock.png" alt="Womens black frock">
+                                </div>
+
+                                <div class="product-info">
+                                    <h3>Women's Black Frock</h3>
+                                    <p class="product-price">LKR 5,200</p>
+                                    <button onclick="addToCart()">Add to Cart</button>
+                                </div>
+                        </article>
+
+                        <!-- women handbag -->
+                        <article class="product-card"
+                                 data-category="accessories"
+                                 data-price="4200"
+                                 data-colour="white"
+                                 data-sizes="s,m,l"
+                                 data-new="true">
+                                <div class="product-image">
+                                    <span class="product-badge">new</span>
+                                    <img src="images/bag.png" alt="Women handbag">
+                                </div>
+
+                                <div class="product-info">
+                                    <h3>Women's Handbag</h3>
+                                    <p class="product-price">LKR 4,200</p>
+                                    <button onclick="addToCart()">Add to Cart</button>
+                                </div>
+                        </article>
+
+                        <!--lether belt-->
+                        
+                        <article class="product-card"
+                                 data-category="accessories"
+                                 data-price="5500"
+                                 data-colour="black"
+                                 data-sizes="s,m,l,xl"
+                                 data-new="false">
+                            <div class="product-image">
+                                <img src="images/belt.png" alt="Leather belt">
+                            </div>
+
+                            <div class="product-info">
+                                <h3> Genuin leather Belt</h3>
+                                <p class="product-price">LKR 5,500</p>
+                                <button onclick="addToCart()">Add to Cart</button>
+                            </div>
+                        </article>
+
+                        <!--White hat-->
+                        <article class="product-card"
+                                 data-category="accessories"
+                                 data-price="990"
+                                 data-colour="white"
+                                 data-sizes="s,m,l"
+                                 data-new="true">
+                                <div class="product-image">    
+                                    <img src="images/hat.png" alt="Womens White hat">
+                                </div>
+
+                                <div class="product-info">
+                                    <h3>Women's White Hat</h3>
+                                    <p class="product-price">LKR 990</p>
+                                    <button onclick="addToCart()">Add to Cart</button>
+                                </div>
+                        </article>
+
+                        <!-- women's watch -->
+                        <article class="product-card"
+                                 data-category="accessories"
+                                 data-price="8200"
+                                 data-colour="white"
+                                 data-sizes="s,m,l"
+                                 data-new="true">
+                                <div class="product-image">
+                                    <span class="product-badge">new</span>
+                                    <img src="images/watch (2).png" alt="women's watch">
+                                </div>
+
+                                <div class="product-info">
+                                    <h3>Women's Watch</h3>
+                                    <p class="product-price">LKR 4,200</p>
+                                    <button onclick="addToCart()">Add to Cart</button>
+                                </div>
+                        </article>
+
+
+                    </div>
+                </section>
+            </div>
+        </section>
+    </main>
+    
+<!-- Website Footer -->
+<footer class="footer" id="about">
+
+    <div class="footer-container">
+
+        <!-- About Section -->
+        <div class="footer-about">
+
+            <h3>
+                Fashion<span>Bug</span>
+            </h3>
+
+            <p>
+                Welcome to FashionBug! We bring you the latest
+                fashion trends with stylish, comfortable, and
+                high-quality clothing for every occasion.
+                Discover your perfect style with our carefully
+                selected collections at affordable prices.
+                Dress confidently, look great, and express
+                yourself with FashionBug!
+            </p>
+
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-links">
+
+            <h4>Quick Links</h4>
+
+            <ul>
+                <li><a href="mine.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="outfit.html">Outfit Builder</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="mine.html">My Account</a></li>
+            </ul>
+
+        </div>
+
+        <!-- Contact Section -->
+        <div class="footer-contact">
+
+            <h4>Contact Us</h4>
+
+            <p>Location: Matara, Sri Lanka</p>
+            <p>Delivery: Island-wide</p>
+            <p>Payment: Cash on Delivery & Online payment</p>
+            <p>Follow us on social media</p>
+
+            <div class="social">
+                <ul>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">YouTube</a></li>
+                    <li><a href="#">Facebook</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Copyright -->
+    <div class="footer-bottom">
+
+        <p>
+            &copy; 2026 FashionBug Sri Lanka.
+            All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+<script src="shop22.js"></script>
+</body>
+</html>

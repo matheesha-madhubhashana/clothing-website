@@ -1,0 +1,540 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FashionBug | Discover Your Style</title>
+
+    
+    <style>
+
+       
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: white;
+        }
+
+
+      
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 15px;
+
+            background-color: #111111;
+            min-height: 70px;
+            padding: 15px 8%;
+        }
+
+        .logo {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 2.3rem;
+            color: white;
+        }
+
+        .logo span {
+            color: #E50914;
+        }
+
+ 
+
+        .navbar ul {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .navbar ul li a {
+            text-decoration: none;
+            color: #F0F0F0;
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .navbar ul li a:hover {
+            color: #E50914;
+            font-weight: 700;
+            text-decoration: underline;
+            text-decoration-color: #E50914;
+            text-underline-offset: 8px;
+        }
+
+
+       
+
+        .hero {
+            min-height: 550px;
+
+            background-image:
+                linear-gradient(
+                    rgba(0, 0, 0, 0.55),
+                    rgba(0, 0, 0, 0.55)
+                ),
+                url("clothing.jpg");
+
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+
+            padding: 50px 10%;
+        }
+
+        .hero-content {
+            color: white;
+            max-width: 650px;
+        }
+
+        .hero-content h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 3.8rem;
+            font-weight: 900;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero-content h1 span {
+            color: #E50914;
+        }
+
+        .hero-content p {
+            font-size: 1.1rem;
+            color: #E0E0E0;
+            margin-bottom: 30px;
+        }
+
+        .hero-content a {
+            display: inline-block;
+            background-color: #E50914;
+            color: white;
+            text-decoration: none;
+            font-weight: 700;
+            padding: 14px 30px;
+            border-radius: 4px;
+            transition: 0.3s;
+        }
+
+        .hero-content a:hover {
+            background-color: white;
+            color: #E50914;
+            transform: translateX(3px);
+        }
+
+
+      
+
+        .collections {
+            padding: 60px 8%;
+        }
+
+        .collections h1 {
+            text-align: center;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2rem;
+            margin-bottom: 40px;
+        }
+
+        .image {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .category-card {
+            position: relative;
+            flex: 1 1 250px;
+            min-width: 0;
+            height: 420px;
+            overflow: hidden;
+            border-radius: 8px;
+        }
+
+        .category-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s;
+        }
+
+        .category-card:hover img {
+            transform: scale(1.08);
+        }
+
+       
+
+        .category-content {
+            position: absolute;
+            bottom: 25px;
+            left: 20px;
+            color: white;
+            z-index: 1;
+        }
+
+        .category-content h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2rem;
+            margin-bottom: 12px;
+        }
+
+        .category-content a {
+            display: inline-block;
+            background-color: #E50914;
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            padding: 10px 20px;
+            border-radius: 4px;
+            transition: 0.3s;
+        }
+
+        .category-content a:hover {
+            background-color: white;
+            color: #E50914;
+        }
+
+
+        
+
+        footer {
+            background-color: #111111;
+            color: white;
+            padding: 50px 8% 20px;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 40px;
+            margin-bottom: 35px;
+        }
+
+        .footer-about {
+            flex: 2 1 250px;
+        }
+
+        .footer-links,
+        .footer-contact {
+            flex: 1 1 150px;
+        }
+
+        .footer h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 1.5rem;
+            margin-bottom: 18px;
+        }
+
+        .footer h3 span {
+            color: #E50914;
+        }
+
+        .footer h4 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.1rem;
+            margin-bottom: 18px;
+            color: #E50914;
+        }
+
+        .footer p {
+            color: #CCCCCC;
+            font-size: 0.85rem;
+            line-height: 1.9;
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links ul li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links ul li a {
+            text-decoration: none;
+            color: #CCCCCC;
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+
+        .footer-links ul li a:hover {
+            color: #E50914;
+            padding-left: 5px;
+        }
+
+        .footer-contact p {
+            margin-bottom: 10px;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #444444;
+            padding-top: 20px;
+            text-align: center;
+        }
+
+        .footer-bottom p {
+            font-size: 0.8rem;
+            color: #999999;
+        }
+
+        .social ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .social ul li {
+            background-color: #E50914;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-family: 'Montserrat', sans-serif;
+            transition: 0.3s;
+        }
+
+        .social ul li:hover {
+            background-color: white;
+        }
+
+        .social ul li a {
+            text-decoration: none;
+            color: white;
+            font-size: 0.8rem;
+            transition: 0.3s;
+        }
+
+        .social ul li:hover a {
+            color: #E50914;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+ 
+
+    <header>
+
+        <h3 class="logo">
+            Fashion<span>Bug</span>
+        </h3>
+
+        <nav class="navbar">
+
+            <ul>
+                <li><a href="mine.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="outfit.html">Outfit Builder</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="mine.html">Account</a></li>
+                <li><a href="cart.html">Cart</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+   
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>
+                Discover Your
+                <span>Style.</span>
+            </h1>
+
+            <p>
+                Upgrade your wardrobe with FashionBug.
+                Explore the latest trends and express yourself
+                with confidence.
+            </p>
+
+            <a href="outfit.html">
+                Explore Outfit Builder →
+            </a>
+
+        </div>
+
+    </section>
+
+
+   
+
+    <section class="collections">
+
+        <h1>Featured Collections</h1>
+
+        <div class="image">
+
+            <div class="category-card">
+
+                <img src="men.jpg" alt="Men Fashion">
+
+                <div class="category-content">
+
+                    <h2>Men</h2>
+
+                    <a href="shop.html">Explore Now</a>
+
+                </div>
+
+            </div>
+
+
+            <div class="category-card">
+
+                <img src="women.jpg" alt="Women Fashion">
+
+                <div class="category-content">
+
+                    <h2>Women</h2>
+
+                    <a href="shop.html">Explore Now</a>
+
+                </div>
+
+            </div>
+
+
+            <div class="category-card">
+
+                <img src="new.jpg" alt="New Arrivals">
+
+                <div class="category-content">
+
+                    <h2>New Arrivals</h2>
+
+                    <a href="shop.html">Explore Now</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+   
+
+    <footer class="footer" id="about">
+
+        <div class="footer-container">
+
+
+           
+
+            <div class="footer-about">
+
+                <h3>
+                    Fashion<span>Bug</span>
+                </h3>
+
+                <p>
+                    Welcome to FashionBug! We bring you the latest
+                    fashion trends with stylish, comfortable, and
+                    high-quality clothing for every occasion.
+                    Discover your perfect style with our carefully
+                    selected collections at affordable prices.
+                    Dress confidently, look great, and express
+                    yourself with FashionBug!
+                </p>
+
+            </div>
+
+
+           
+
+            <div class="footer-links">
+
+                <h4>Quick Links</h4>
+
+                <ul>
+
+                    <li><a href="mine.html">Home</a></li>
+
+                    <li><a href="shop.html">Shop</a></li>
+
+                    <li><a href="outfit.html">Outfit Builder</a></li>
+
+                    <li><a href="#about">About Us</a></li>
+
+                    <li><a href="mine.html">My Account</a></li>
+
+                </ul>
+
+            </div>
+
+
+           
+
+            <div class="footer-contact">
+
+                <h4>Contact Us</h4>
+
+                <p>Location:Matara,Sri Lanka</p>
+                <p>Delivery: Island-wide</p>
+
+                <p>Payment: Cash on Delivery & Online payment</p>
+
+                <p>Follow us on social media</p>
+                
+                <div class="social">
+                    <ul>
+                    <li><a href="inster#">Instergram</a></li>
+                    <li><a href="yt#">YouTube</a></li>
+                    <li><a href="fb#">FaceBook</a></li>
+                    </ul>
+                </div>
+                
+
+            </div>
+
+
+        </div>
+
+
+     
+
+        <div class="footer-bottom" id="test">
+
+            <p>
+                &copy; 2026 FashionBug Sri Lanka.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+</body>
+
+</html>

@@ -1,0 +1,312 @@
+/* Basic page styling */
+
+/* Header */
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    background-color: #111111;
+    min-height: 70px;
+    padding: 15px 8%;
+}
+
+/* Website Logo */
+
+.logo {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 2.3rem;
+    color: white;
+}
+
+.logo span {
+    color: #E50914;
+}
+
+.logo a {
+    text-decoration: none;
+    color: white;
+}
+
+/* Navigation Bar */
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 30px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #F0F0F0;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: #E50914;
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-color: #E50914;
+    text-underline-offset: 8px;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Shop heading */
+
+.shop-section {
+    padding: 30px 40px;
+}
+
+/* Shop layout */
+
+.shop-container {
+    display: flex;
+    gap: 30px;
+}
+
+/* Filter sidebar */
+
+.filter-sidebar {
+    width: 25%;
+}
+
+/* Products section */
+
+.products-section {
+    width: 75%;
+}
+/* Filter group */
+
+.filter-group {
+    margin-top: 25px;
+}
+
+.filter-options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.filter-options label {
+    cursor: pointer;
+}
+/* Product Grid */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* Product Card */
+
+.product-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Product Image Area */
+
+.product-image {
+    height: 220px;
+    background-color: #f2f2f2;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* New Product Badge */
+
+.product-image {
+    position: relative;
+}
+
+.product-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+
+    background-color: #E50914;
+    color: white;
+
+    padding: 5px 10px;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.product-image img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+/* Product Information */
+
+.product-info {
+    padding: 15px;
+}
+
+.product-info h3 {
+    margin: 0 0 10px;
+}
+
+.product-price {
+    font-weight: bold;
+}
+
+/* Footer */
+
+footer {
+    background-color: #111111;
+    color: white;
+    padding: 50px 8% 20px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-bottom: 35px;
+}
+
+.footer-about {
+    flex: 2 1 250px;
+}
+
+.footer-links,
+.footer-contact {
+    flex: 1 1 150px;
+}
+
+.footer h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 1.5rem;
+    margin-bottom: 18px;
+}
+
+.footer h3 span {
+    color: #E50914;
+}
+
+.footer h4 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.1rem;
+    margin-bottom: 18px;
+    color: #E50914;
+}
+
+.footer p {
+    color: #CCCCCC;
+    font-size: 0.85rem;
+    line-height: 1.9;
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links ul li {
+    margin-bottom: 12px;
+}
+
+.footer-links ul li a {
+    text-decoration: none;
+    color: #CCCCCC;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.footer-links ul li a:hover {
+    color: #E50914;
+    padding-left: 5px;
+}
+
+.footer-contact p {
+    margin-bottom: 10px;
+}
+
+.footer-bottom {
+    border-top: 1px solid #444444;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    font-size: 0.8rem;
+    color: #999999;
+}
+
+.social ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.social ul li {
+    background-color: #E50914;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-family: 'Montserrat', sans-serif;
+    transition: 0.3s;
+}
+
+.social ul li:hover {
+    background-color: white;
+}
+
+.social ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 0.8rem;
+    transition: 0.3s;
+}
+
+.social ul li:hover a {
+    color: #E50914;
+}
+/* Add to Cart Button */
+
+.product-info button {
+    background-color: black;
+    color: white;
+
+    border: none;
+    padding: 10px 20px;
+
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Button Hover Effect */
+
+.product-info button:hover {
+    background-color:red;
+    color: white;
+}
